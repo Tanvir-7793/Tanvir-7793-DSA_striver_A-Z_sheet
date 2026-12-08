@@ -1,0 +1,176 @@
+# 🚀 Striver A-Z DSA Sheet
+
+> My journey through **Striver's A-Z DSA Sheet** — building Data Structures & Algorithms from scratch, one problem at a time.
+
+[![Java](https://img.shields.io/badge/Language-Java-blue?logo=java&logoColor=white)](https://www.java.com/)
+[![Striver A-Z DSA](https://img.shields.io/badge/Series-Striver%20A--Z%20DSA-orange)](https://takeuforward.org/strivers-a2z-dsa-course/sheet/)
+[![Progress](https://img.shields.io/badge/Status-In%20Progress-brightgreen)](https://github.com/Tanvir-7793/DSA_striver_A-Z_sheet)
+
+---
+
+## 📚 Topic-Wise Problems
+
+All solutions are organized by topic. Click a topic to open its folder.
+
+| # | Topic | Folder | Problems | Status |
+|---|-------|--------|----------|--------|
+| 1 | 🔁 Recursion | [`Rucursion/`](./Rucursion) | Recursion basics, backtracking, multiple recursive calls | ✅ Started |
+| 2 | 🎨 Patterns | [`Patterns- Question Solving/`](./Patterns-%20Question%20Solving) | Pattern printing problems | ✅ Started |
+| 3 | 🔢 Maths for DSA | [`MathsForDSA/`](./MathsForDSA) | Primes, GCD, digits, divisors, Armstrong, palindrome | ✅ Started |
+| 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
+
+> 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
+
+---
+
+## 🗂️ Problems by Topic
+
+### 1️⃣ Recursion
+
+| Problem | File | Solution |
+|---------|------|----------|
+| Print 1 to N | [`Print1toN.java`](./Rucursion/Print1toN.java) | [View](./Rucursion/Print1toN.java) |
+| Print N to 1 | [`PrintNto1.java`](./Rucursion/PrintNto1.java) | [View](./Rucursion/PrintNto1.java) |
+| Print 1 to N (Backtracking) | [`Print1toN_By_Backtracking.java`](./Rucursion/Print1toN_By_Backtracking.java) | [View](./Rucursion/Print1toN_By_Backtracking.java) |
+| Print N to 1 (Backtracking) | [`PrintNto1_By_Backtracking.java`](./Rucursion/PrintNto1_By_Backtracking.java) | [View](./Rucursion/PrintNto1_By_Backtracking.java) |
+| Reverse an Array | [`ReverseAnArrayBy_Recursion.java`](./Rucursion/ReverseAnArrayBy_Recursion.java) | [View](./Rucursion/ReverseAnArrayBy_Recursion.java) |
+| Check Palindrome String | [`Check_String_Palandrom_OR_NOT.java`](./Rucursion/Check_String_Palandrom_OR_NOT.java) | [View](./Rucursion/Check_String_Palandrom_OR_NOT.java) |
+| Factorial (Functional way) | [`Fctorial_Of_N_by_Functional_way.java`](./Rucursion/Fctorial_Of_N_by_Functional_way.java) | [View](./Rucursion/Fctorial_Of_N_by_Functional_way.java) |
+| Factorial (Parameterised way) | [`Fctorial_Of_N_by_Parameterise_way.java`](./Rucursion/Fctorial_Of_N_by_Parameterise_way.java) | [View](./Rucursion/Fctorial_Of_N_by_Parameterise_way.java) |
+| Sum of N Numbers (Functional way) | [`Sum_Of_N_Numbers_by_Functional_way.java`](./Rucursion/Sum_Of_N_Numbers_by_Functional_way.java) | [View](./Rucursion/Sum_Of_N_Numbers_by_Functional_way.java) |
+| Sum of N Numbers (Parameterised way) | [`Sum_Of_N_Numbers_by_Parametrise_way.java`](./Rucursion/Sum_Of_N_Numbers_by_Parametrise_way.java) | [View](./Rucursion/Sum_Of_N_Numbers_by_Parametrise_way.java) |
+| Problems on Recursion | [`ProblemsOnRecursion.java`](./Rucursion/ProblemsOnRecursion.java) | [View](./Rucursion/ProblemsOnRecursion.java) |
+| Fibonacci Series (Multiple Recursive Call) | [`Multiple_Recursive_Call/Fibonacci_Serise.java`](./Rucursion/Multiple_Recursive_Call/Fibonacci_Serise.java) | [View](./Rucursion/Multiple_Recursive_Call/Fibonacci_Serise.java) |
+
+### 2️⃣ Patterns — Question Solving
+
+| Problem | File | Solution |
+|---------|------|----------|
+| Pattern 1 | [`Pattern1.java`](./Patterns-%20Question%20Solving/Pattern1.java) | [View](./Patterns-%20Question%20Solving/Pattern1.java) |
+| Pattern 2 | [`Pattern2.java`](./Patterns-%20Question%20Solving/Pattern2.java) | [View](./Patterns-%20Question%20Solving/Pattern2.java) |
+| Pattern 3 | [`Pattern3.java`](./Patterns-%20Question%20Solving/Pattern3.java) | [View](./Patterns-%20Question%20Solving/Pattern3.java) |
+| Patterns | [`Patterns.java`](./Patterns-%20Question%20Solving/Patterns.java) | [View](./Patterns-%20Question%20Solving/Patterns.java) |
+| Revision Patterns | [`Revision_pattterns.java`](./Patterns-%20Question%20Solving/Revision_pattterns.java) | [View](./Patterns-%20Question%20Solving/Revision_pattterns.java) |
+
+### 3️⃣ Maths for DSA
+
+| Problem | File | Solution |
+|---------|------|----------|
+| Count Digit | [`CountDigit.java`](./MathsForDSA/CountDigit.java) | [View](./MathsForDSA/CountDigit.java) |
+| Check Prime | [`CheckPrime.java`](./MathsForDSA/CheckPrime.java) | [View](./MathsForDSA/CheckPrime.java) |
+| Reverse Number | [`ReverseNumber.java`](./MathsForDSA/ReverseNumber.java) | [View](./MathsForDSA/ReverseNumber.java) |
+| Palindrome Number | [`PlandromNumberCheck.java`](./MathsForDSA/PlandromNumberCheck.java) | [View](./MathsForDSA/PlandromNumberCheck.java) |
+| Armstrong Number | [`ArmstrongNo.java`](./MathsForDSA/ArmstrongNo.java) | [View](./MathsForDSA/ArmstrongNo.java) |
+| GCD | [`GCD.java`](./MathsForDSA/GCD.java) | [View](./MathsForDSA/GCD.java) |
+| No of Divisors | [`NoOfDivisors.java`](./MathsForDSA/NoOfDivisors.java) | [View](./MathsForDSA/NoOfDivisors.java) |
+
+### 4️⃣ Collection Framework
+
+| Problem | File | Solution |
+|---------|------|----------|
+| Learn ArrayList | [`LearnArrayList.java`](./CollectionFramework/LearnArrayList.java) | [View](./CollectionFramework/LearnArrayList.java) |
+
+---
+
+## 🗺️ Folder Structure
+
+```
+DSA_striver_A-Z_sheet/
+├── 📁 Rucursion/
+│   ├── 📄 Print1toN.java
+│   ├── 📄 PrintNto1.java
+│   ├── 📄 ReverseAnArrayBy_Recursion.java
+│   ├── 📄 Check_String_Palandrom_OR_NOT.java
+│   ├── 📄 ProblemsOnRecursion.java
+│   ├── 📄 Fctorial_Of_N_by_Functional_way.java
+│   ├── 📄 Fctorial_Of_N_by_Parameterise_way.java
+│   ├── 📄 Sum_Of_N_Numbers_by_Functional_way.java
+│   ├── 📄 Sum_Of_N_Numbers_by_Parametrise_way.java
+│   ├── 📄 Print1toN_By_Backtracking.java
+│   ├── 📄 PrintNto1_By_Backtracking.java
+│   └── 📁 Multiple_Recursive_Call/
+│       └── 📄 Fibonacci_Serise.java
+├── 📁 Patterns- Question Solving/
+│   ├── 📄 Pattern1.java
+│   ├── 📄 Pattern2.java
+│   ├── 📄 Pattern3.java
+│   ├── 📄 Patterns.java
+│   └── 📄 Revision_pattterns.java
+├── 📁 MathsForDSA/
+│   ├── 📄 CountDigit.java
+│   ├── 📄 CheckPrime.java
+│   ├── 📄 ReverseNumber.java
+│   ├── 📄 PlandromNumberCheck.java
+│   ├── 📄 ArmstrongNo.java
+│   ├── 📄 GCD.java
+│   └── 📄 NoOfDivisors.java
+├── 📁 CollectionFramework/
+│   └── 📄 LearnArrayList.java
+├── 📄 index.html          # Interactive file browser
+├── 📄 README.md
+└── 📄 .gitignore
+```
+
+---
+
+## 🎯 My Progress Tracker
+
+```text
+Recursion        ████████░░░░░░░░░░░░░░░░░░  20%
+Patterns         ████░░░░░░░░░░░░░░░░░░░░░░  10%
+Maths for DSA    ███████░░░░░░░░░░░░░░░░░░░  15%
+Collection       █░░░░░░░░░░░░░░░░░░░░░░░░░   5%
+Overall          █████░░░░░░░░░░░░░░░░░░░░░  12%
+```
+
+---
+
+## 🛠️ How to Run
+
+```bash
+# Clone the repo
+git clone https://github.com/Tanvir-7793/DSA_striver_A-Z_sheet.git
+cd DSA_striver_A-Z_sheet
+
+# Compile any Java file
+javac <folder>/<FileName>.java
+java <FileName>
+```
+
+Example:
+```bash
+javac Rucursion/Print1toN.java
+java Print1toN
+```
+
+---
+
+## 📌 Roadmap (Striver A-Z)
+
+- [x] Recursion — Started
+- [x] Patterns — Started
+- [x] Maths for DSA — Started
+- [x] Collection Framework — Started
+- [ ] Time & Space Complexity
+- [ ] Searching & Sorting
+- [ ] Arrays
+- [ ] Strings
+- [ ] Linked List
+- [ ] Stack & Queue
+- [ ] Tree / BST
+- [ ] Graph
+- [ ] Dynamic Programming
+- [ ] Bit Manipulation
+- [ ] Heap / Priority Queue
+
+---
+
+## 🤝 Connect
+
+**Tanvir**  
+Striver A-Z DSA Learner  
+📂 [GitHub Repo](https://github.com/Tanvir-7793/DSA_striver_A-Z_sheet)
+
+---
+
+*Consistency > Intensity. Keep coding every day. 💻*
