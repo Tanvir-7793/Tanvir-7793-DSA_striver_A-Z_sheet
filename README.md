@@ -5,6 +5,7 @@
 [![Java](https://img.shields.io/badge/Language-Java-blue?logo=java&logoColor=white)](https://www.java.com/)
 [![Striver A-Z DSA](https://img.shields.io/badge/Series-Striver%20A--Z%20DSA-orange)](https://takeuforward.org/strivers-a2z-dsa-course/sheet/)
 [![Progress](https://img.shields.io/badge/Status-In%20Progress-brightgreen)](https://github.com/Tanvir-7793/DSA_striver_A-Z_sheet)
+[![Live Site](https://img.shields.io/badge/Live%20Site-striver--a--z--series.netlify.app-8a2be2)](https://striver-a-z-series.netlify.app/)
 
 ---
 
