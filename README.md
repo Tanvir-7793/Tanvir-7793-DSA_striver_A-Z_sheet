@@ -19,6 +19,8 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 2 | 🎨 Patterns | [`Patterns- Question Solving/`](./Patterns-%20Question%20Solving) | Pattern printing problems | ✅ Started |
 | 3 | 🔢 Maths for DSA | [`MathsForDSA/`](./MathsForDSA) | Primes, GCD, digits, divisors, Armstrong, palindrome | ✅ Started |
 | 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
+| 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
+| 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection Sort implementation + notes | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -71,6 +73,24 @@ All solutions are organized by topic. Click a topic to open its folder.
 |---------|------|----------|
 | Learn ArrayList | [`LearnArrayList.java`](./CollectionFramework/LearnArrayList.java) | [View](./CollectionFramework/LearnArrayList.java) |
 
+### 5️⃣ Hashing
+
+| Problem | File | Solution |
+|---------|------|----------|
+| Find Highest Frequency Element | [`Find_Highest_Freq_Element.java`](./Hashing/Find_Highest_Freq_Element.java) | [View](./Hashing/Find_Highest_Freq_Element.java) |
+| No. of Occurrence in Array | [`No_Of_Occurance_In_Array.java`](./Hashing/No_Of_Occurance_In_Array.java) | [View](./Hashing/No_Of_Occurance_In_Array.java) |
+| No. of Occurrence in String | [`No_Of_Occurance_In_String.java`](./Hashing/No_Of_Occurance_In_String.java) | [View](./Hashing/No_Of_Occurance_In_String.java) |
+| Hashing Basics - Notes | [`BasicsOfHashing/Hashing_in_DSA_Java_Notes.md`](./Hashing/BasicsOfHashing/Hashing_in_DSA_Java_Notes.md) | [View](./Hashing/BasicsOfHashing/Hashing_in_DSA_Java_Notes.md) |
+| HashMap in Java | [`BasicsOfHashing/HashMap_In_Java.java`](./Hashing/BasicsOfHashing/HashMap_In_Java.java) | [View](./Hashing/BasicsOfHashing/HashMap_In_Java.java) |
+| HashSet in Java | [`BasicsOfHashing/HashSet_In_Java.java`](./Hashing/BasicsOfHashing/HashSet_In_Java.java) | [View](./Hashing/BasicsOfHashing/HashSet_In_Java.java) |
+
+### 6️⃣ Sorting
+
+| Problem | File | Solution |
+|---------|------|----------|
+| Selection Sort | [`Selection_Sort.java`](./Sorting/Selection_Sort.java) | [View](./Sorting/Selection_Sort.java) |
+| Selection Sort Notes | [`Selection_Sort_Notes.md`](./Sorting/Selection_Sort_Notes.md) | [View](./Sorting/Selection_Sort_Notes.md) |
+
 ---
 
 ## 🗺️ Folder Structure
@@ -107,6 +127,17 @@ DSA_striver_A-Z_sheet/
 │   └── 📄 NoOfDivisors.java
 ├── 📁 CollectionFramework/
 │   └── 📄 LearnArrayList.java
+├── 📁 Hashing/
+│   ├── 📄 Find_Highest_Freq_Element.java
+│   ├── 📄 No_Of_Occurance_In_Array.java
+│   ├── 📄 No_Of_Occurance_In_String.java
+│   └── 📁 BasicsOfHashing/
+│       ├── 📄 Hashing_in_DSA_Java_Notes.md
+│       ├── 📄 HashMap_In_Java.java
+│       └── 📄 HashSet_In_Java.java
+├── 📁 Sorting/
+│   ├── 📄 Selection_Sort.java
+│   └── 📄 Selection_Sort_Notes.md
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
@@ -121,7 +152,9 @@ Recursion        ████████░░░░░░░░░░░░░
 Patterns         ████░░░░░░░░░░░░░░░░░░░░░░  10%
 Maths for DSA    ███████░░░░░░░░░░░░░░░░░░░  15%
 Collection       █░░░░░░░░░░░░░░░░░░░░░░░░░   5%
-Overall          █████░░░░░░░░░░░░░░░░░░░░░  12%
+Hashing          ██████░░░░░░░░░░░░░░░░░░░░   20%
+Sorting          ██░░░░░░░░░░░░░░░░░░░░░░░░   10%
+Overall          █████░░░░░░░░░░░░░░░░░░░░░  14%
 ```
 
 ---
@@ -153,7 +186,7 @@ java Print1toN
 - [x] Maths for DSA — Started
 - [x] Collection Framework — Started
 - [ ] Time & Space Complexity
-- [ ] Searching & Sorting
+- [x] Searching & Sorting — Started
 - [ ] Arrays
 - [ ] Strings
 - [ ] Linked List
