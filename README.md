@@ -20,7 +20,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 3 | 🔢 Maths for DSA | [`MathsForDSA/`](./MathsForDSA) | Primes, GCD, digits, divisors, Armstrong, palindrome | ✅ Started |
 | 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
 | 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
-| 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection Sort implementation + notes | ✅ Started |
+| 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble & Insertion Sort implementations + notes | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -90,6 +90,10 @@ All solutions are organized by topic. Click a topic to open its folder.
 |---------|------|----------|
 | Selection Sort | [`Selection_Sort.java`](./Sorting/Selection_Sort.java) | [View](./Sorting/Selection_Sort.java) |
 | Selection Sort Notes | [`Selection_Sort_Notes.md`](./Sorting/Selection_Sort_Notes.md) | [View](./Sorting/Selection_Sort_Notes.md) |
+| Bubble Sort | [`Bubble_Sort.java`](./Sorting/Bubble_Sort.java) | [View](./Sorting/Bubble_Sort.java) |
+| Bubble Sort Notes | [`Bubble_Sort_Notes.md`](./Sorting/Bubble_Sort_Notes.md) | [View](./Sorting/Bubble_Sort_Notes.md) |
+| Insertion Sort | [`Insertion_Sort.java`](./Sorting/Insertion_Sort.java) | [View](./Sorting/Insertion_Sort.java) |
+| Insertion Sort Notes | [`Insertion_Sort_Notes.md`](./Sorting/Insertion_Sort_Notes.md) | [View](./Sorting/Insertion_Sort_Notes.md) |
 
 ---
 
@@ -137,7 +141,11 @@ DSA_striver_A-Z_sheet/
 │       └── 📄 HashSet_In_Java.java
 ├── 📁 Sorting/
 │   ├── 📄 Selection_Sort.java
-│   └── 📄 Selection_Sort_Notes.md
+│   ├── 📄 Selection_Sort_Notes.md
+│   ├── 📄 Bubble_Sort.java
+│   ├── 📄 Bubble_Sort_Notes.md
+│   ├── 📄 Insertion_Sort.java
+│   └── 📄 Insertion_Sort_Notes.md
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
@@ -153,8 +161,8 @@ Patterns         ████░░░░░░░░░░░░░░░░░
 Maths for DSA    ███████░░░░░░░░░░░░░░░░░░░  15%
 Collection       █░░░░░░░░░░░░░░░░░░░░░░░░░   5%
 Hashing          ██████░░░░░░░░░░░░░░░░░░░░   20%
-Sorting          ██░░░░░░░░░░░░░░░░░░░░░░░░   10%
-Overall          █████░░░░░░░░░░░░░░░░░░░░░  14%
+Sorting          ███████░░░░░░░░░░░░░░░░░░░░   25%
+Overall          ██████░░░░░░░░░░░░░░░░░░░░░░░  15%
 ```
 
 ---
