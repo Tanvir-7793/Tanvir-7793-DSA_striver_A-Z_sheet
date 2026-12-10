@@ -290,7 +290,7 @@ function render(filterText="", filterTopic=""){
   grid.innerHTML="";
   let shown=0;
   data.forEach(topic=>{
-    if(filterTopic && topic.topic!==filterTopic) return;
+    if(filterTopic && filterTopic!=="All" && topic.topic!==filterTopic) return;
     const files = topic.sub.filter(f=>{
       const q=filterText.toLowerCase();
       return f.name.toLowerCase().includes(q) || f.file.toLowerCase().includes(q);
