@@ -20,7 +20,8 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 3 | 🔢 Maths for DSA | [`MathsForDSA/`](./MathsForDSA) | Primes, GCD, digits, divisors, Armstrong, palindrome | ✅ Started |
 | 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
 | 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
-| 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble & Insertion Sort implementations + notes | ✅ Started |
+| 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble, Insertion & Merge Sort implementations + notes | ✅ Started |
+| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -94,6 +95,17 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Bubble Sort Notes | [`Bubble_Sort_Notes.md`](./Sorting/Bubble_Sort_Notes.md) | [View](./Sorting/Bubble_Sort_Notes.md) |
 | Insertion Sort | [`Insertion_Sort.java`](./Sorting/Insertion_Sort.java) | [View](./Sorting/Insertion_Sort.java) |
 | Insertion Sort Notes | [`Insertion_Sort_Notes.md`](./Sorting/Insertion_Sort_Notes.md) | [View](./Sorting/Insertion_Sort_Notes.md) |
+| Merge Sort | [`Merge_Sort.java`](./Sorting/Merge_Sort.java) | [View](./Sorting/Merge_Sort.java) |
+| Merge Sort Notes | [`Merge_Sort_Notes.md`](./Sorting/Merge_Sort_Notes.md) | [View](./Sorting/Merge_Sort_Notes.md) |
+
+### 7️⃣ Arrays
+
+| Problem | File | Solution |
+|---------|------|----------|
+| Check If Array Is Sorted | [`Arrays/Basic/Check_If_Array_Is_Sorted.java`](./Arrays/Basic/Check_If_Array_Is_Sorted.java) | [View](./Arrays/Basic/Check_If_Array_Is_Sorted.java) |
+| Largest Element | [`Arrays/Basic/Largest_Element.java`](./Arrays/Basic/Largest_Element.java) | [View](./Arrays/Basic/Largest_Element.java) |
+| Remove Duplicate From Array | [`Arrays/Basic/Remove_Dublicate_From_Array.java`](./Arrays/Basic/Remove_Dublicate_From_Array.java) | [View](./Arrays/Basic/Remove_Dublicate_From_Array.java) |
+| Second Largest Element | [`Arrays/Basic/Second_Lagest_Element.java`](./Arrays/Basic/Second_Lagest_Element.java) | [View](./Arrays/Basic/Second_Lagest_Element.java) |
 
 ---
 
@@ -145,7 +157,15 @@ DSA_striver_A-Z_sheet/
 │   ├── 📄 Bubble_Sort.java
 │   ├── 📄 Bubble_Sort_Notes.md
 │   ├── 📄 Insertion_Sort.java
-│   └── 📄 Insertion_Sort_Notes.md
+│   ├── 📄 Insertion_Sort_Notes.md
+│   ├── 📄 Merge_Sort.java
+│   └── 📄 Merge_Sort_Notes.md
+├── 📁 Arrays/
+│   └── 📁 Basic/
+│       ├── 📄 Check_If_Array_Is_Sorted.java
+│       ├── 📄 Largest_Element.java
+│       ├── 📄 Remove_Dublicate_From_Array.java
+│       └── 📄 Second_Lagest_Element.java
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
@@ -155,15 +175,16 @@ DSA_striver_A-Z_sheet/
 
 ## 🎯 My Progress Tracker
 
-```text
-Recursion        ████████░░░░░░░░░░░░░░░░░░  20%
-Patterns         ████░░░░░░░░░░░░░░░░░░░░░░  10%
-Maths for DSA    ███████░░░░░░░░░░░░░░░░░░░  15%
-Collection       █░░░░░░░░░░░░░░░░░░░░░░░░░   5%
-Hashing          ██████░░░░░░░░░░░░░░░░░░░░   20%
-Sorting          ███████░░░░░░░░░░░░░░░░░░░░   25%
-Overall          ██████░░░░░░░░░░░░░░░░░░░░░░░  15%
-```
+| Topic | Progress |
+|-------|----------|
+| Recursion | ████████░░░░░░░░░░░░░░░░░░ 20% |
+| Patterns | ████░░░░░░░░░░░░░░░░░░░░░░ 10% |
+| Maths for DSA | ███████░░░░░░░░░░░░░░░░░░░ 15% |
+| Collection | █░░░░░░░░░░░░░░░░░░░░░░░░░ 5% |
+| Hashing | ██████░░░░░░░░░░░░░░░░░░░░ 20% |
+| Sorting | ████████░░░░░░░░░░░░░░░░░░ 25% |
+| Arrays | █░░░░░░░░░░░░░░░░░░░░░░░░░ 5% |
+| **Overall** | ██████░░░░░░░░░░░░░░░░░░░░░░░ 15% |
 
 ---
 
@@ -185,6 +206,12 @@ javac Rucursion/Print1toN.java
 java Print1toN
 ```
 
+Arrays example:
+```bash
+javac Arrays/Basic/Largest_Element.java
+java Largest_Element
+```
+
 ---
 
 ## 📌 Roadmap (Striver A-Z)
@@ -193,9 +220,10 @@ java Print1toN
 - [x] Patterns — Started
 - [x] Maths for DSA — Started
 - [x] Collection Framework — Started
-- [ ] Time & Space Complexity
+- [x] Hashing — Started
 - [x] Searching & Sorting — Started
-- [ ] Arrays
+- [x] Arrays — Started
+- [ ] Time & Space Complexity
 - [ ] Strings
 - [ ] Linked List
 - [ ] Stack & Queue
