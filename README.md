@@ -97,6 +97,9 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Insertion Sort Notes | [`Insertion_Sort_Notes.md`](./Sorting/Insertion_Sort_Notes.md) | [View](./Sorting/Insertion_Sort_Notes.md) |
 | Merge Sort | [`Merge_Sort.java`](./Sorting/Merge_Sort.java) | [View](./Sorting/Merge_Sort.java) |
 | Merge Sort Notes | [`Merge_Sort_Notes.md`](./Sorting/Merge_Sort_Notes.md) | [View](./Sorting/Merge_Sort_Notes.md) |
+| Quick Sort | [`Quick_Sort.java`](./Sorting/Quick_Sort.java) | [View](./Sorting/Quick_Sort.java) |
+| Quick Sort Notes | [`Merge_Sort_Notes.md`](./Sorting/Quick_Sort_Notes.md) | [View](./Sorting/Quick_Sort_Notes.md) |
+
 
 ### 7️⃣ Arrays
 
