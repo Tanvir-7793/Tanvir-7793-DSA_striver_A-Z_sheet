@@ -21,7 +21,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
 | 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
 | 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble, Insertion & Merge Sort implementations + notes | ✅ Started |
-| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest | ✅ Started |
+| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -109,6 +109,8 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Largest Element | [`Arrays/Basic/Largest_Element.java`](./Arrays/Basic/Largest_Element.java) | [View](./Arrays/Basic/Largest_Element.java) |
 | Remove Duplicate From Array | [`Arrays/Basic/Remove_Dublicate_From_Array.java`](./Arrays/Basic/Remove_Dublicate_From_Array.java) | [View](./Arrays/Basic/Remove_Dublicate_From_Array.java) |
 | Second Largest Element | [`Arrays/Basic/Second_Lagest_Element.java`](./Arrays/Basic/Second_Lagest_Element.java) | [View](./Arrays/Basic/Second_Lagest_Element.java) |
+| Left Rotate Array By One Place | [`Arrays/Basic/Left_Rotate_Array_By_One_Place.java`](./Arrays/Basic/Left_Rotate_Array_By_One_Place.java) | [View](./Arrays/Basic/Left_Rotate_Array_By_One_Place.java) |
+| Left Rotate Array By D Place | [`Arrays/Basic/Left_Rotate_Array_By_D_Place.java`](./Arrays/Basic/Left_Rotate_Array_By_D_Place.java) | [View](./Arrays/Basic/Left_Rotate_Array_By_D_Place.java) |
 
 ---
 
@@ -168,7 +170,9 @@ DSA_striver_A-Z_sheet/
 │       ├── 📄 Check_If_Array_Is_Sorted.java
 │       ├── 📄 Largest_Element.java
 │       ├── 📄 Remove_Dublicate_From_Array.java
-│       └── 📄 Second_Lagest_Element.java
+│       ├── 📄 Second_Lagest_Element.java
+│       ├── 📄 Left_Rotate_Array_By_One_Place.java
+│       └── 📄 Left_Rotate_Array_By_D_Place.java
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
