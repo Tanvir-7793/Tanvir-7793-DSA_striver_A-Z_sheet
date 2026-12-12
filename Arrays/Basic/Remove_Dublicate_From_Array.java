@@ -21,7 +21,9 @@ public class Remove_Dublicate_From_Array {
 
         // Number of unique elements
         System.out.println("Unique count: " + (i + 1));
-
+        int x=4;
+         int sqt =(int) Math.sqrt(x);
+        System.out.println(sqt);
         
     }
 }

@@ -111,6 +111,11 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Second Largest Element | [`Arrays/Basic/Second_Lagest_Element.java`](./Arrays/Basic/Second_Lagest_Element.java) | [View](./Arrays/Basic/Second_Lagest_Element.java) |
 | Left Rotate Array By One Place | [`Arrays/Basic/Left_Rotate_Array_By_One_Place.java`](./Arrays/Basic/Left_Rotate_Array_By_One_Place.java) | [View](./Arrays/Basic/Left_Rotate_Array_By_One_Place.java) |
 | Left Rotate Array By D Place | [`Arrays/Basic/Left_Rotate_Array_By_D_Place.java`](./Arrays/Basic/Left_Rotate_Array_By_D_Place.java) | [View](./Arrays/Basic/Left_Rotate_Array_By_D_Place.java) |
+| Intersection Of Two Sorted Arrays | [`Arrays/Basic/Intersection_Of_Two_Sorted_Array.java`](./Arrays/Basic/Intersection_Of_Two_Sorted_Array.java) | [View](./Arrays/Basic/Intersection_Of_Two_Sorted_Array.java) |
+| Linear Search | [`Arrays/Basic/Linear_Search.java`](./Arrays/Basic/Linear_Search.java) | [View](./Arrays/Basic/Linear_Search.java) |
+| Move Zeros To End | [`Arrays/Basic/Move_Zeros_To_End.java`](./Arrays/Basic/Move_Zeros_To_End.java) | [View](./Arrays/Basic/Move_Zeros_To_End.java) |
+| Right Rotate Array By One Place | [`Arrays/Basic/Right_Rotate_Array_By_One_Place.java`](./Arrays/Basic/Right_Rotate_Array_By_One_Place.java) | [View](./Arrays/Basic/Right_Rotate_Array_By_One_Place.java) |
+| Union Of Two Sorted Arrays | [`Arrays/Basic/Union_Of_Two_Sorted_Array.java`](./Arrays/Basic/Union_Of_Two_Sorted_Array.java) | [View](./Arrays/Basic/Union_Of_Two_Sorted_Array.java) |
 
 ---
 
@@ -172,7 +177,12 @@ DSA_striver_A-Z_sheet/
 │       ├── 📄 Remove_Dublicate_From_Array.java
 │       ├── 📄 Second_Lagest_Element.java
 │       ├── 📄 Left_Rotate_Array_By_One_Place.java
-│       └── 📄 Left_Rotate_Array_By_D_Place.java
+│       ├── 📄 Left_Rotate_Array_By_D_Place.java
+│       ├── 📄 Intersection_Of_Two_Sorted_Array.java
+│       ├── 📄 Linear_Search.java
+│       ├── 📄 Move_Zeros_To_End.java
+│       ├── 📄 Right_Rotate_Array_By_One_Place.java
+│       └── 📄 Union_Of_Two_Sorted_Array.java
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
