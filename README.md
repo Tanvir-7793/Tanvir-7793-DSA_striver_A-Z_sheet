@@ -21,7 +21,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
 | 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
 | 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble, Insertion & Merge Sort implementations + notes | ✅ Started |
-| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places | ✅ Started |
+| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -116,6 +116,9 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Move Zeros To End | [`Arrays/Basic/Move_Zeros_To_End.java`](./Arrays/Basic/Move_Zeros_To_End.java) | [View](./Arrays/Basic/Move_Zeros_To_End.java) |
 | Right Rotate Array By One Place | [`Arrays/Basic/Right_Rotate_Array_By_One_Place.java`](./Arrays/Basic/Right_Rotate_Array_By_One_Place.java) | [View](./Arrays/Basic/Right_Rotate_Array_By_One_Place.java) |
 | Union Of Two Sorted Arrays | [`Arrays/Basic/Union_Of_Two_Sorted_Array.java`](./Arrays/Basic/Union_Of_Two_Sorted_Array.java) | [View](./Arrays/Basic/Union_Of_Two_Sorted_Array.java) |
+| Find Missing Number In Array | [`Arrays/Basic/Finding_Missing_No_In_Array.java`](./Arrays/Basic/Finding_Missing_No_In_Array.java) | [View](./Arrays/Basic/Finding_Missing_No_In_Array.java) |
+| Maximum Consecutive Ones | [`Arrays/Basic/Maximum_Consecutive_Ones.java`](./Arrays/Basic/Maximum_Consecutive_Ones.java) | [View](./Arrays/Basic/Maximum_Consecutive_Ones.java) |
+| Number Appears Ones | [`Arrays/Basic/Number_Appears_Ones.java`](./Arrays/Basic/Number_Appears_Ones.java) | [View](./Arrays/Basic/Number_Appears_Ones.java) |
 
 ---
 
@@ -182,7 +185,10 @@ DSA_striver_A-Z_sheet/
 │       ├── 📄 Linear_Search.java
 │       ├── 📄 Move_Zeros_To_End.java
 │       ├── 📄 Right_Rotate_Array_By_One_Place.java
-│       └── 📄 Union_Of_Two_Sorted_Array.java
+│       ├── 📄 Union_Of_Two_Sorted_Array.java
+│       ├── 📄 Finding_Missing_No_In_Array.java
+│       ├── 📄 Maximum_Consecutive_Ones.java
+│       └── 📄 Number_Appears_Ones.java
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
@@ -200,7 +206,7 @@ DSA_striver_A-Z_sheet/
 | Collection | █░░░░░░░░░░░░░░░░░░░░░░░░░ 5% |
 | Hashing | ██████░░░░░░░░░░░░░░░░░░░░ 20% |
 | Sorting | ████████░░░░░░░░░░░░░░░░░░ 25% |
-| Arrays | █░░░░░░░░░░░░░░░░░░░░░░░░░ 5% |
+| Arrays | █░░░░░░░░░░░░░░░░░░░░░░░░░ 15% |
 | **Overall** | ██████░░░░░░░░░░░░░░░░░░░░░░░ 15% |
 
 ---
