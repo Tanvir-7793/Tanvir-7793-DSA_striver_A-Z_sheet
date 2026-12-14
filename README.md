@@ -21,7 +21,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
 | 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
 | 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble, Insertion & Merge Sort implementations + notes | ✅ Started |
-| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once | ✅ Started |
+| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once, longest subarray with sum K | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -119,6 +119,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Find Missing Number In Array | [`Arrays/Basic/Finding_Missing_No_In_Array.java`](./Arrays/Basic/Finding_Missing_No_In_Array.java) | [View](./Arrays/Basic/Finding_Missing_No_In_Array.java) |
 | Maximum Consecutive Ones | [`Arrays/Basic/Maximum_Consecutive_Ones.java`](./Arrays/Basic/Maximum_Consecutive_Ones.java) | [View](./Arrays/Basic/Maximum_Consecutive_Ones.java) |
 | Number Appears Ones | [`Arrays/Basic/Number_Appears_Ones.java`](./Arrays/Basic/Number_Appears_Ones.java) | [View](./Arrays/Basic/Number_Appears_Ones.java) |
+| Longest Subarray With Sum K | [`Arrays/Basic/Longest_Subarray_With_Sum_K.java`](./Arrays/Basic/Longest_Subarray_With_Sum_K.java) | [View](./Arrays/Basic/Longest_Subarray_With_Sum_K.java) |
 
 ---
 
@@ -188,7 +189,8 @@ DSA_striver_A-Z_sheet/
 │       ├── 📄 Union_Of_Two_Sorted_Array.java
 │       ├── 📄 Finding_Missing_No_In_Array.java
 │       ├── 📄 Maximum_Consecutive_Ones.java
-│       └── 📄 Number_Appears_Ones.java
+│       ├── 📄 Number_Appears_Ones.java
+│       └── 📄 Longest_Subarray_With_Sum_K.java
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
