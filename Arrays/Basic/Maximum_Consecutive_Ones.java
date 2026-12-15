@@ -13,7 +13,6 @@ public class Maximum_Consecutive_Ones {
                 count = 0;
             }
 
-
             if (count> max && count != 1) {
                 max = count;
             }
