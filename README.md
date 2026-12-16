@@ -21,7 +21,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
 | 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
 | 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble, Insertion & Merge Sort implementations + notes | ✅ Started |
-| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once, longest subarray with sum K | ✅ Started |
+| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once, longest subarray with sum K, Majority Element (medium) | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -122,6 +122,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Longest Subarray With Sum K | [`Arrays/Basic/Longest_Subarray_With_Sum_K.java`](./Arrays/Basic/Longest_Subarray_With_Sum_K.java) | [View](./Arrays/Basic/Longest_Subarray_With_Sum_K.java) |
 | Sort Array Of 0s, 1s And 2s | [`Arrays/Basic/Sort_Array_Of_Zeros_Ones_Twos.java`](./Arrays/Basic/Sort_Array_Of_Zeros_Ones_Twos.java) | [View](./Arrays/Basic/Sort_Array_Of_Zeros_Ones_Twos.java) |
 | Two Sum | [`Arrays/Basic/Two_Sum.java`](./Arrays/Basic/Two_Sum.java) | [View](./Arrays/Basic/Two_Sum.java) |
+| Majority Element | [`Arrays/Midium/Majority_Element.java`](./Arrays/Midium/Majority_Element.java) | [View](./Arrays/Midium/Majority_Element.java) |
 
 ---
 
@@ -177,24 +178,26 @@ DSA_striver_A-Z_sheet/
 │   ├── 📄 Merge_Sort.java
 │   └── 📄 Merge_Sort_Notes.md
 ├── 📁 Arrays/
-│   └── 📁 Basic/
-│       ├── 📄 Check_If_Array_Is_Sorted.java
-│       ├── 📄 Largest_Element.java
-│       ├── 📄 Remove_Dublicate_From_Array.java
-│       ├── 📄 Second_Lagest_Element.java
-│       ├── 📄 Left_Rotate_Array_By_One_Place.java
-│       ├── 📄 Left_Rotate_Array_By_D_Place.java
-│       ├── 📄 Intersection_Of_Two_Sorted_Array.java
-│       ├── 📄 Linear_Search.java
-│       ├── 📄 Move_Zeros_To_End.java
-│       ├── 📄 Right_Rotate_Array_By_One_Place.java
-│       ├── 📄 Union_Of_Two_Sorted_Array.java
-│       ├── 📄 Finding_Missing_No_In_Array.java
-│       ├── 📄 Maximum_Consecutive_Ones.java
-│       ├── 📄 Number_Appears_Ones.java
-│       ├── 📄 Longest_Subarray_With_Sum_K.java
-│       ├── 📄 Sort_Array_Of_Zeros_Ones_Twos.java
-│       └── 📄 Two_Sum.java
+│   ├── 📁 Basic/
+│   │   ├── 📄 Check_If_Array_Is_Sorted.java
+│   │   ├── 📄 Largest_Element.java
+│   │   ├── 📄 Remove_Dublicate_From_Array.java
+│   │   ├── 📄 Second_Lagest_Element.java
+│   │   ├── 📄 Left_Rotate_Array_By_One_Place.java
+│   │   ├── 📄 Left_Rotate_Array_By_D_Place.java
+│   │   ├── 📄 Intersection_Of_Two_Sorted_Array.java
+│   │   ├── 📄 Linear_Search.java
+│   │   ├── 📄 Move_Zeros_To_End.java
+│   │   ├── 📄 Right_Rotate_Array_By_One_Place.java
+│   │   ├── 📄 Union_Of_Two_Sorted_Array.java
+│   │   ├── 📄 Finding_Missing_No_In_Array.java
+│   │   ├── 📄 Maximum_Consecutive_Ones.java
+│   │   ├── 📄 Number_Appears_Ones.java
+│   │   ├── 📄 Longest_Subarray_With_Sum_K.java
+│   │   ├── 📄 Sort_Array_Of_Zeros_Ones_Twos.java
+│   │   └── 📄 Two_Sum.java
+│   └── 📁 Midium/
+│       └── 📄 Majority_Element.java
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
@@ -212,7 +215,7 @@ DSA_striver_A-Z_sheet/
 | Collection | █░░░░░░░░░░░░░░░░░░░░░░░░░ 5% |
 | Hashing | ██████░░░░░░░░░░░░░░░░░░░░ 20% |
 | Sorting | ████████░░░░░░░░░░░░░░░░░░ 25% |
-| Arrays | █░░░░░░░░░░░░░░░░░░░░░░░░░ 15% |
+| Arrays | ███░░░░░░░░░░░░░░░░░░░░░░ 20% |
 | **Overall** | ██████░░░░░░░░░░░░░░░░░░░░░░░ 15% |
 
 ---
