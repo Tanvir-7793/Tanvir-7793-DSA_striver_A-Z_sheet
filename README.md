@@ -21,7 +21,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
 | 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
 | 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble, Insertion & Merge Sort implementations + notes | ✅ Started |
-| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once, longest subarray with sum K, Majority Element (medium), Best Time To Buy And Sell Stock, Maximum Subarray Sum (Kadane's) | ✅ Started |
+| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once, longest subarray with sum K, Majority Element (medium), Best Time To Buy And Sell Stock, Maximum Subarray Sum (Kadane's), Next Permutation, Rearrange Array (alternating +/- variants) | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -125,6 +125,9 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Majority Element | [`Arrays/Midium/Majority_Element.java`](./Arrays/Midium/Majority_Element.java) | [View](./Arrays/Midium/Majority_Element.java) |
 | Best Time To Buy And Sell Stock | [`Arrays/Basic/Best_Time_To_Buy_And_Sell_Stock.java`](./Arrays/Basic/Best_Time_To_Buy_And_Sell_Stock.java) | [View](./Arrays/Basic/Best_Time_To_Buy_And_Sell_Stock.java) |
 | Maximum Subarray Sum | [`Arrays/Basic/Maximum_Subarray_Sum.java`](./Arrays/Basic/Maximum_Subarray_Sum.java) | [View](./Arrays/Basic/Maximum_Subarray_Sum.java) |
+| Next Permutation | [`Arrays/Basic/Next_Permutation.java`](./Arrays/Basic/Next_Permutation.java) | [View](./Arrays/Basic/Next_Permutation.java) |
+| Rearrange Array — Alternating +/- (Variant 1) | [`Arrays/Basic/RearrangeArray/Rearrange_Array_Alternating_Post_Nig.java`](./Arrays/Basic/RearrangeArray/Rearrange_Array_Alternating_Post_Nig.java) | [View](./Arrays/Basic/RearrangeArray/Rearrange_Array_Alternating_Post_Nig.java) |
+| Rearrange Array — Alternating +/- (Variant 2) | [`Arrays/Basic/RearrangeArray/Rearrange_Array_Verient_2.java`](./Arrays/Basic/RearrangeArray/Rearrange_Array_Verient_2.java) | [View](./Arrays/Basic/RearrangeArray/Rearrange_Array_Verient_2.java) |
 
 ---
 
@@ -199,7 +202,11 @@ DSA_striver_A-Z_sheet/
 │   │   ├── 📄 Sort_Array_Of_Zeros_Ones_Twos.java
 │   │   ├── 📄 Two_Sum.java
 │   │   ├── 📄 Best_Time_To_Buy_And_Sell_Stock.java
-│   │   └── 📄 Maximum_Subarray_Sum.java
+│   │   ├── 📄 Maximum_Subarray_Sum.java
+│   │   ├── 📄 Next_Permutation.java
+│   │   └── 📁 RearrangeArray/
+│   │       ├── 📄 Rearrange_Array_Alternating_Post_Nig.java
+│   │       └── 📄 Rearrange_Array_Verient_2.java
 │   └── 📁 Midium/
 │       └── 📄 Majority_Element.java
 ├── 📄 index.html          # Interactive file browser
