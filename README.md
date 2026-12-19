@@ -128,6 +128,8 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Next Permutation | [`Arrays/Basic/Next_Permutation.java`](./Arrays/Basic/Next_Permutation.java) | [View](./Arrays/Basic/Next_Permutation.java) |
 | Rearrange Array — Alternating +/- (Variant 1) | [`Arrays/Basic/RearrangeArray/Rearrange_Array_Alternating_Post_Nig.java`](./Arrays/Basic/RearrangeArray/Rearrange_Array_Alternating_Post_Nig.java) | [View](./Arrays/Basic/RearrangeArray/Rearrange_Array_Alternating_Post_Nig.java) |
 | Rearrange Array — Alternating +/- (Variant 2) | [`Arrays/Basic/RearrangeArray/Rearrange_Array_Verient_2.java`](./Arrays/Basic/RearrangeArray/Rearrange_Array_Verient_2.java) | [View](./Arrays/Basic/RearrangeArray/Rearrange_Array_Verient_2.java) |
+| Leaders In An Array | [`Arrays/Basic/Leaders_In_An_Array.java`](./Arrays/Basic/Leaders_In_An_Array.java) | [View](./Arrays/Basic/Leaders_In_An_Array.java) |
+| Plus One | [`Arrays/Basic/Pluse_One.java`](./Arrays/Basic/Pluse_One.java) | [View](./Arrays/Basic/Pluse_One.java) |
 
 ---
 
@@ -204,6 +206,8 @@ DSA_striver_A-Z_sheet/
 │   │   ├── 📄 Best_Time_To_Buy_And_Sell_Stock.java
 │   │   ├── 📄 Maximum_Subarray_Sum.java
 │   │   ├── 📄 Next_Permutation.java
+│   │   ├── 📄 Leaders_In_An_Array.java
+│   │   ├── 📄 Pluse_One.java
 │   │   └── 📁 RearrangeArray/
 │   │       ├── 📄 Rearrange_Array_Alternating_Post_Nig.java
 │   │       └── 📄 Rearrange_Array_Verient_2.java
