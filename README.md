@@ -119,6 +119,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Find Missing Number In Array | [`Arrays/Basic/Finding_Missing_No_In_Array.java`](./Arrays/Basic/Finding_Missing_No_In_Array.java) | [View](./Arrays/Basic/Finding_Missing_No_In_Array.java) |
 | Maximum Consecutive Ones | [`Arrays/Basic/Maximum_Consecutive_Ones.java`](./Arrays/Basic/Maximum_Consecutive_Ones.java) | [View](./Arrays/Basic/Maximum_Consecutive_Ones.java) |
 | Number Appears Ones | [`Arrays/Basic/Number_Appears_Ones.java`](./Arrays/Basic/Number_Appears_Ones.java) | [View](./Arrays/Basic/Number_Appears_Ones.java) |
+| Longest Consecutive Sequence | [`Arrays/Basic/Longest_Consecutive_Sequence.java`](./Arrays/Basic/Longest_Consecutive_Sequence.java) | [View](./Arrays/Basic/Longest_Consecutive_Sequence.java) |
 | Longest Subarray With Sum K | [`Arrays/Basic/Longest_Subarray_With_Sum_K.java`](./Arrays/Basic/Longest_Subarray_With_Sum_K.java) | [View](./Arrays/Basic/Longest_Subarray_With_Sum_K.java) |
 | Sort Array Of 0s, 1s And 2s | [`Arrays/Basic/Sort_Array_Of_Zeros_Ones_Twos.java`](./Arrays/Basic/Sort_Array_Of_Zeros_Ones_Twos.java) | [View](./Arrays/Basic/Sort_Array_Of_Zeros_Ones_Twos.java) |
 | Two Sum | [`Arrays/Basic/Two_Sum.java`](./Arrays/Basic/Two_Sum.java) | [View](./Arrays/Basic/Two_Sum.java) |
@@ -200,6 +201,7 @@ DSA_striver_A-Z_sheet/
 │   │   ├── 📄 Finding_Missing_No_In_Array.java
 │   │   ├── 📄 Maximum_Consecutive_Ones.java
 │   │   ├── 📄 Number_Appears_Ones.java
+│   │   ├── 📄 Longest_Consecutive_Sequence.java
 │   │   ├── 📄 Longest_Subarray_With_Sum_K.java
 │   │   ├── 📄 Sort_Array_Of_Zeros_Ones_Twos.java
 │   │   ├── 📄 Two_Sum.java
