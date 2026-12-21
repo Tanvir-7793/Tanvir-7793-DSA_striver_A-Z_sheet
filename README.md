@@ -21,7 +21,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 4 | 🗂️ Collection Framework | [`CollectionFramework/`](./CollectionFramework) | ArrayList and Java Collections | ✅ Started |
 | 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
 | 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble, Insertion & Merge Sort implementations + notes | ✅ Started |
-| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once, longest subarray with sum K, Majority Element (medium), Best Time To Buy And Sell Stock, Maximum Subarray Sum (Kadane's), Next Permutation, Rearrange Array (alternating +/- variants) | ✅ Started |
+| 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once, longest subarray with sum K, Majority Element (medium), Best Time To Buy And Sell Stock, Maximum Subarray Sum (Kadane's), Next Permutation, Rearrange Array (alternating +/- variants), Set Matrix Zeroes, Spiral Traversal of Matrix (medium) | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -124,6 +124,8 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Sort Array Of 0s, 1s And 2s | [`Arrays/Midium/Sort_Array_Of_Zeros_Ones_Twos.java`](./Arrays/Midium/Sort_Array_Of_Zeros_Ones_Twos.java) | [View](./Arrays/Midium/Sort_Array_Of_Zeros_Ones_Twos.java) |
 | Two Sum | [`Arrays/Basic/Two_Sum.java`](./Arrays/Basic/Two_Sum.java) | [View](./Arrays/Basic/Two_Sum.java) |
 | Majority Element | [`Arrays/Midium/Majority_Element.java`](./Arrays/Midium/Majority_Element.java) | [View](./Arrays/Midium/Majority_Element.java) |
+| Set Matrix Zeroes | [`Arrays/Midium/Set_Matrix_Zero.java`](./Arrays/Midium/Set_Matrix_Zero.java) | [View](./Arrays/Midium/Set_Matrix_Zero.java) |
+| Spiral Traversal Of Matrix | [`Arrays/Midium/Spiral_Traversal_Of_Matrix.java`](./Arrays/Midium/Spiral_Traversal_Of_Matrix.java) | [View](./Arrays/Midium/Spiral_Traversal_Of_Matrix.java) |
 | Best Time To Buy And Sell Stock | [`Arrays/Basic/Best_Time_To_Buy_And_Sell_Stock.java`](./Arrays/Basic/Best_Time_To_Buy_And_Sell_Stock.java) | [View](./Arrays/Basic/Best_Time_To_Buy_And_Sell_Stock.java) |
 | Maximum Subarray Sum | [`Arrays/Basic/Maximum_Subarray_Sum.java`](./Arrays/Basic/Maximum_Subarray_Sum.java) | [View](./Arrays/Basic/Maximum_Subarray_Sum.java) |
 | Next Permutation | [`Arrays/Midium/Next_Permutation.java`](./Arrays/Midium/Next_Permutation.java) | [View](./Arrays/Midium/Next_Permutation.java) |
@@ -214,7 +216,9 @@ DSA_striver_A-Z_sheet/
 │       ├── 📄 Longest_Consecutive_Sequence.java
 │       ├── 📄 Maximum_Consecutive_Ones.java
 │       ├── 📄 Next_Permutation.java
-│       └── 📄 Sort_Array_Of_Zeros_Ones_Twos.java
+│       ├── 📄 Set_Matrix_Zero.java
+│       ├── 📄 Sort_Array_Of_Zeros_Ones_Twos.java
+│       └── 📄 Spiral_Traversal_Of_Matrix.java
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
@@ -232,8 +236,8 @@ DSA_striver_A-Z_sheet/
 | Collection | █░░░░░░░░░░░░░░░░░░░░░░░░░ 5% |
 | Hashing | ██████░░░░░░░░░░░░░░░░░░░░ 20% |
 | Sorting | ████████░░░░░░░░░░░░░░░░░░ 25% |
-| Arrays | ███░░░░░░░░░░░░░░░░░░░░░░ 20% |
-| **Overall** | ██████░░░░░░░░░░░░░░░░░░░░░░░ 15% |
+| Arrays | █████░░░░░░░░░░░░░░░░░░░░░░ 30% |
+| **Overall** | ███████░░░░░░░░░░░░░░░░░░░░░░░ 17% |
 
 ---
 
