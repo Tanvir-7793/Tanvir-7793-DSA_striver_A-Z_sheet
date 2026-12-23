@@ -1,5 +1,5 @@
 
-package Arrays.Basic;
+package Arrays.Midium;
 import java.util.*;
 public class Longest_Consecutive_Sequence {
     public static void main(String[] args) {

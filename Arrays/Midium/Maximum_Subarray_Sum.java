@@ -1,4 +1,4 @@
-package Arrays.Basic;
+package Arrays.Midium;
 //Que - Find the largest sum of subarray 
 // arr [] = [-2,-3,4,-1,-2,1,5,-3]   ans = 7 [4,-1,-2,1,5]
 public class Maximum_Subarray_Sum {

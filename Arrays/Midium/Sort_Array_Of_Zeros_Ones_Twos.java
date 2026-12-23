@@ -1,4 +1,4 @@
-package Arrays.Basic;
+package Arrays.Midium;
 // IMP AND INTERESTING QUE. 
 // NEW CONCEPT - 3 POINTER & DNF
 import java.util.Arrays;

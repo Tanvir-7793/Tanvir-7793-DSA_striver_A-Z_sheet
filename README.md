@@ -117,7 +117,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Right Rotate Array By One Place | [`Arrays/Basic/Right_Rotate_Array_By_One_Place.java`](./Arrays/Basic/Right_Rotate_Array_By_One_Place.java) | [View](./Arrays/Basic/Right_Rotate_Array_By_One_Place.java) |
 | Union Of Two Sorted Arrays | [`Arrays/Basic/Union_Of_Two_Sorted_Array.java`](./Arrays/Basic/Union_Of_Two_Sorted_Array.java) | [View](./Arrays/Basic/Union_Of_Two_Sorted_Array.java) |
 | Find Missing Number In Array | [`Arrays/Basic/Finding_Missing_No_In_Array.java`](./Arrays/Basic/Finding_Missing_No_In_Array.java) | [View](./Arrays/Basic/Finding_Missing_No_In_Array.java) |
-| Maximum Consecutive Ones | [`Arrays/Basic/Maximum_Consecutive_Ones.java`](./Arrays/Basic/Maximum_Consecutive_Ones.java) | [View](./Arrays/Basic/Maximum_Consecutive_Ones.java) |
+| Maximum Consecutive Ones | [`Arrays/Midium/Maximum_Consecutive_Ones.java`](./Arrays/Midium/Maximum_Consecutive_Ones.java) | [View](./Arrays/Midium/Maximum_Consecutive_Ones.java) |
 | Number Appears Ones | [`Arrays/Basic/Number_Appears_Ones.java`](./Arrays/Basic/Number_Appears_Ones.java) | [View](./Arrays/Basic/Number_Appears_Ones.java) |
 | Longest Consecutive Sequence | [`Arrays/Midium/Longest_Consecutive_Sequence.java`](./Arrays/Midium/Longest_Consecutive_Sequence.java) | [View](./Arrays/Midium/Longest_Consecutive_Sequence.java) |
 | Longest Subarray With Sum K | [`Arrays/Basic/Longest_Subarray_With_Sum_K.java`](./Arrays/Basic/Longest_Subarray_With_Sum_K.java) | [View](./Arrays/Basic/Longest_Subarray_With_Sum_K.java) |
@@ -126,8 +126,9 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Majority Element | [`Arrays/Midium/Majority_Element.java`](./Arrays/Midium/Majority_Element.java) | [View](./Arrays/Midium/Majority_Element.java) |
 | Set Matrix Zeroes | [`Arrays/Midium/Set_Matrix_Zero.java`](./Arrays/Midium/Set_Matrix_Zero.java) | [View](./Arrays/Midium/Set_Matrix_Zero.java) |
 | Spiral Traversal Of Matrix | [`Arrays/Midium/Spiral_Traversal_Of_Matrix.java`](./Arrays/Midium/Spiral_Traversal_Of_Matrix.java) | [View](./Arrays/Midium/Spiral_Traversal_Of_Matrix.java) |
+| Rotate Matrix By 90 Degrees | [`Arrays/Midium/Rotate_Matrix_By_90.java`](./Arrays/Midium/Rotate_Matrix_By_90.java) | [View](./Arrays/Midium/Rotate_Matrix_By_90.java) |
 | Best Time To Buy And Sell Stock | [`Arrays/Basic/Best_Time_To_Buy_And_Sell_Stock.java`](./Arrays/Basic/Best_Time_To_Buy_And_Sell_Stock.java) | [View](./Arrays/Basic/Best_Time_To_Buy_And_Sell_Stock.java) |
-| Maximum Subarray Sum | [`Arrays/Basic/Maximum_Subarray_Sum.java`](./Arrays/Basic/Maximum_Subarray_Sum.java) | [View](./Arrays/Basic/Maximum_Subarray_Sum.java) |
+| Maximum Subarray Sum | [`Arrays/Midium/Maximum_Subarray_Sum.java`](./Arrays/Midium/Maximum_Subarray_Sum.java) | [View](./Arrays/Midium/Maximum_Subarray_Sum.java) |
 | Next Permutation | [`Arrays/Midium/Next_Permutation.java`](./Arrays/Midium/Next_Permutation.java) | [View](./Arrays/Midium/Next_Permutation.java) |
 | Rearrange Array — Alternating +/- (Variant 1) | [`Arrays/Basic/RearrangeArray/Rearrange_Array_Alternating_Post_Nig.java`](./Arrays/Basic/RearrangeArray/Rearrange_Array_Alternating_Post_Nig.java) | [View](./Arrays/Basic/RearrangeArray/Rearrange_Array_Alternating_Post_Nig.java) |
 | Rearrange Array — Alternating +/- (Variant 2) | [`Arrays/Basic/RearrangeArray/Rearrange_Array_Verient_2.java`](./Arrays/Basic/RearrangeArray/Rearrange_Array_Verient_2.java) | [View](./Arrays/Basic/RearrangeArray/Rearrange_Array_Verient_2.java) |
@@ -205,7 +206,6 @@ DSA_striver_A-Z_sheet/
 │   │   ├── 📄 Longest_Subarray_With_Sum_K.java
 │   │   ├── 📄 Two_Sum.java
 │   │   ├── 📄 Best_Time_To_Buy_And_Sell_Stock.java
-│   │   ├── 📄 Maximum_Subarray_Sum.java
 │   │   ├── 📄 Leaders_In_An_Array.java
 │   │   ├── 📄 Pluse_One.java
 │   │   └── 📁 RearrangeArray/
@@ -218,6 +218,8 @@ DSA_striver_A-Z_sheet/
 │       ├── 📄 Next_Permutation.java
 │       ├── 📄 Set_Matrix_Zero.java
 │       ├── 📄 Sort_Array_Of_Zeros_Ones_Twos.java
+│       ├── 📄 Maximum_Subarray_Sum.java
+│       ├── 📄 Rotate_Matrix_By_90.java
 │       └── 📄 Spiral_Traversal_Of_Matrix.java
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
