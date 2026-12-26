@@ -22,6 +22,7 @@ All solutions are organized by topic. Click a topic to open its folder.
 | 5 | 🔐 Hashing | [`Hashing/`](./Hashing) | Highest freq element, occurrences in array/string, HashMap/HashSet basics | ✅ Started |
 | 6 | 🔀 Sorting | [`Sorting/`](./Sorting) | Selection, Bubble, Insertion & Merge Sort implementations + notes | ✅ Started |
 | 7 | 📦 Arrays | [`Arrays/`](./Arrays) | Array basics — sorted check, largest element, duplicates, second largest, left rotate by one & d places, right rotate, intersection, linear search, move zeros, union, missing number, max consecutive ones, number appearing once, longest subarray with sum K, Majority Element (medium), Best Time To Buy And Sell Stock, Maximum Subarray Sum (Kadane's), Next Permutation, Rearrange Array (alternating +/- variants), Set Matrix Zeroes, Spiral Traversal of Matrix (medium) | ✅ Started |
+| 8 | 📈 Arrays — Advance | [`Arrays/Advance/`](./Arrays/Advance) | Pascal Triangle — print row, print entire triangle, find element by row & column index | ✅ Started |
 
 > 💡 *Folder `Rucursion` includes a `Multiple_Recursive_Call` subfolder for Fibonacci-style problems.*
 
@@ -135,6 +136,14 @@ All solutions are organized by topic. Click a topic to open its folder.
 | Leaders In An Array | [`Arrays/Basic/Leaders_In_An_Array.java`](./Arrays/Basic/Leaders_In_An_Array.java) | [View](./Arrays/Basic/Leaders_In_An_Array.java) |
 | Plus One | [`Arrays/Basic/Pluse_One.java`](./Arrays/Basic/Pluse_One.java) | [View](./Arrays/Basic/Pluse_One.java) |
 
+### 8️⃣ Arrays — Advance
+
+| Problem | File | Solution |
+|---------|------|----------|
+| Print Row of Pascal Triangle | [`Arrays/Advance/Pascal_Traingle/Print_Row.java`](./Arrays/Advance/Pascal_Traingle/Print_Row.java) | [View](./Arrays/Advance/Pascal_Traingle/Print_Row.java) |
+| Print Entire Pascal Triangle | [`Arrays/Advance/Pascal_Traingle/Print_Entire_Trangle.java`](./Arrays/Advance/Pascal_Traingle/Print_Entire_Trangle.java) | [View](./Arrays/Advance/Pascal_Traingle/Print_Entire_Trangle.java) |
+| Find Element in Pascal Triangle | [`Arrays/Advance/Pascal_Traingle/Find_Element_In_Pascal_Triangle.java`](./Arrays/Advance/Pascal_Traingle/Find_Element_In_Pascal_Triangle.java) | [View](./Arrays/Advance/Pascal_Traingle/Find_Element_In_Pascal_Triangle.java) |
+
 ---
 
 ## 🗺️ Folder Structure
@@ -221,6 +230,11 @@ DSA_striver_A-Z_sheet/
 │       ├── 📄 Maximum_Subarray_Sum.java
 │       ├── 📄 Rotate_Matrix_By_90.java
 │       └── 📄 Spiral_Traversal_Of_Matrix.java
+│   └── 📁 Advance/
+│       └── 📁 Pascal_Traingle/
+│           ├── 📄 Find_Element_In_Pascal_Triangle.java
+│           ├── 📄 Print_Entire_Trangle.java
+│           └── 📄 Print_Row.java
 ├── 📄 index.html          # Interactive file browser
 ├── 📄 README.md
 └── 📄 .gitignore
